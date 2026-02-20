@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio 2 </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor" id="main-container">
+        <h1 id="titulo">Tienda Gaming</h1>
+
+        <input type="text" id="inputNombre" placeholder="Escribe tu nombre gamer">
+
+        <button id="btnSaludo">Saludar Jugador</button>
+
+        <div class="caja-interactiva" id="cajaColor">Haz clic para cambiar magicamente a algo impresionante</div>
+
+        <div class="seccion-imagen">
+            <img src="images.png" id="logoGaming" alt="Logo Gaming">
+            <p>Doble clic en la imagen para resaltar</p>
+        </div>
+
+        <ul id="lista-tareas">
+            <li class="item">Misión 1: Recolectar oro</li>
+            <li class="item">Misión 2: Subir de nivel</li>
+        </ul>
+        <button onclick="agregarMision()">+ Nueva Misión</button>
+
+        <footer id="pie-pagina">Clic aquí para ver la fecha</footer>
+
+        <hr>
+        
+        <h3>Componente Personalizado:</h3>
+        <tarjeta-gamer></tarjeta-gamer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
